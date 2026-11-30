@@ -1,3 +1,9 @@
 spring:
   application:
     name: foodiepin
+  datasource:
+    url: jdbc:postgresql://localhost:5432/foodiepindb
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  jpa:
+      open-in-view: false
