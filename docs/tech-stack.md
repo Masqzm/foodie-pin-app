@@ -13,7 +13,7 @@ Last updated: 24/11/2026
 ## Database and Caching
 | Technology | Version | Purpose | Why chosen | Alternatives considered |
 |---|---|---|---|---|
-| PostgreSQL | TODO | Main relational database | I've used MySQL and wanted to learn another database (decisions.md #003) | MySQL |
+| PostgreSQL | 18 | Main relational database | I've used MySQL and wanted to learn another database (decisions.md #003) | MySQL |
 | Flyway | (managed by Boot) | Database migrations | TODO | TODO |
 | Redis | TODO | Cache | Cache place-search and embed lookups to cut repeat API calls | In-memory cache (Caffeine) |
 
