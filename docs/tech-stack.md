@@ -5,7 +5,7 @@ Last updated: 24/11/2026
 | Technology | Version | Purpose | Why chosen | Alternatives considered |
 |---|---|---|---|---|
 | Java (Temurin JDK) | 21.0.13 | Main language | I've learned Java (see decisions.md #001). TODO: why 21 specifically | TODO |
-| Spring Boot | 4.x (exact version: TODO) | REST API framework | TODO | TODO |
+| Spring Boot | 4.2.0 | REST API framework | TODO | TODO |
 | Maven | (bundled with project) | Build tool | TODO | Gradle |
 | Spring Data JPA | (managed by Boot) | Database access | TODO | TODO |
 | Bean Validation | (managed by Boot) | Request validation | TODO | TODO |
@@ -13,7 +13,7 @@ Last updated: 24/11/2026
 ## Database and Caching
 | Technology | Version | Purpose | Why chosen | Alternatives considered |
 |---|---|---|---|---|
-| PostgreSQL | 18 | Main relational database | I've used MySQL and wanted to learn another database (decisions.md #003) | MySQL |
+| PostgreSQL | 18.7 | Main relational database | I've used MySQL and wanted to learn another database (decisions.md #003) | MySQL |
 | Flyway | (managed by Boot) | Database migrations | TODO | TODO |
 | Redis | TODO | Cache | Cache place-search and embed lookups to cut repeat API calls | In-memory cache (Caffeine) |
 
