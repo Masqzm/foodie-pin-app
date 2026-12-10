@@ -29,4 +29,3 @@ V<number>__<table_action>_<table_name>.sql
 ```
 * e.g. V1__create_location_table.sql
 * ensure schemas are in migration folder e.g. `server/src/main/resources/db/migration/`
-
